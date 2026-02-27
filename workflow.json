@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Lead Data Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Lead Outreach Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "scoring_agent",
+      "type": "Agent",
+      "label": "Lead Scoring Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "drafting_agent",
+      "type": "Agent",
+      "label": "Email Drafting Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "sender_agent",
+      "type": "Agent",
+      "label": "Email Sender Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Results Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "scoring_agent" },
+    { "source": "manager_agent", "target": "drafting_agent" },
+    { "source": "manager_agent", "target": "sender_agent" },
+    { "source": "sender_agent", "target": "output_node" }
+  ]
+}

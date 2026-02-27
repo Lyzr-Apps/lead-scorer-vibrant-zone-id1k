@@ -1,0 +1,48 @@
+{
+  "agent_name": "Lead Outreach Coordinator",
+  "agent_id": "69a0fe4ead35e97324df0fe9",
+  "description": "Coordinates the lead scoring and email drafting workflow",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "lead_name": "string",
+    "company": "string",
+    "email": "string",
+    "score": "number",
+    "tier": "string",
+    "rationale": ["string"],
+    "engagement_summary": "string",
+    "draft_email": {
+      "subject": "string",
+      "body": "string",
+      "recipient_email": "string",
+      "recipient_name": "string",
+      "tone": "string",
+      "cta_type": "string"
+    }
+  },
+  "example_response": {
+    "lead_name": "Jane Smith",
+    "company": "Acme Corp",
+    "email": "jane.smith@acme.com",
+    "score": 78,
+    "tier": "Hot",
+    "rationale": [
+      "Demo requested signals strong buying intent (+30 points)",
+      "3 form submissions indicate active evaluation (+18 points)",
+      "5 content downloads show deep research engagement (+15 points)",
+      "12 email opens demonstrate consistent interest (+10 points)",
+      "8 website visits reflect sustained awareness (+5 points)"
+    ],
+    "engagement_summary": "High-intent lead with strong multi-channel engagement across demo requests, form submissions, and content consumption.",
+    "draft_email": {
+      "subject": "Following up on your demo request, Jane",
+      "body": "Hi Jane,\n\nI noticed you recently requested a demo of our platform and have been exploring several of our resources. Your team at Acme Corp clearly takes a thoughtful approach to evaluating solutions.\n\nBased on your interest in our integration guides and the forms you submitted, it seems like streamlining your workflow is a top priority. We've helped companies like yours reduce manual processes by 40%.\n\nI'd love to walk you through a personalized demo tailored to Acme Corp's specific needs. Would you have 30 minutes this week?\n\nLooking forward to connecting,\n[Your Name]",
+      "recipient_email": "jane.smith@acme.com",
+      "recipient_name": "Jane Smith",
+      "tone": "direct",
+      "cta_type": "book_demo"
+    }
+  }
+}

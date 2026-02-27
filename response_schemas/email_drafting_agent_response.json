@@ -1,0 +1,24 @@
+{
+  "agent_name": "Email Drafting Agent",
+  "agent_id": "69a0fe3c599c6561fdb6f77f",
+  "description": "Generates personalized follow-up emails based on lead's scored profile and engagement history",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject": "string",
+    "body": "string",
+    "recipient_email": "string",
+    "recipient_name": "string",
+    "tone": "string",
+    "cta_type": "string"
+  },
+  "example_response": {
+    "subject": "Following up on your demo request, Jane",
+    "body": "Hi Jane,\n\nI noticed you recently requested a demo of our platform and have been exploring several of our resources. Your team at Acme Corp clearly takes a thoughtful approach to evaluating solutions.\n\nBased on your interest in our integration guides and the forms you submitted, it seems like streamlining your workflow is a top priority. We've helped companies like yours reduce manual processes by 40%.\n\nI'd love to walk you through a personalized demo tailored to Acme Corp's specific needs. Would you have 30 minutes this week?\n\nLooking forward to connecting,\n[Your Name]",
+    "recipient_email": "jane.smith@acme.com",
+    "recipient_name": "Jane Smith",
+    "tone": "direct",
+    "cta_type": "book_demo"
+  }
+}

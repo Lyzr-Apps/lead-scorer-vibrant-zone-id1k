@@ -1,0 +1,84 @@
+{
+  "app_name": "LeadPulse",
+  "agents": {
+    "lead_scoring_agent": {
+      "agent_id": "69a0fe3cc5d218ed7f28b1e5",
+      "name": "Lead Scoring Agent",
+      "type": "sub-agent",
+      "description": "Analyzes lead engagement patterns and assigns a priority score (1-100) with tier label",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": [],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "email_drafting_agent": {
+      "agent_id": "69a0fe3c599c6561fdb6f77f",
+      "name": "Email Drafting Agent",
+      "type": "sub-agent",
+      "description": "Generates personalized follow-up emails based on lead's scored profile and engagement history",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "tools": [],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "lead_outreach_coordinator": {
+      "agent_id": "69a0fe4ead35e97324df0fe9",
+      "name": "Lead Outreach Coordinator",
+      "type": "manager",
+      "description": "Coordinates the lead scoring and email drafting workflow",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [],
+      "managed_agents": [
+        "69a0fe3cc5d218ed7f28b1e5",
+        "69a0fe3c599c6561fdb6f77f"
+      ],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "email_sender_agent": {
+      "agent_id": "69a0fe65ad35e97324df0feb",
+      "name": "Email Sender Agent",
+      "type": "independent",
+      "description": "Sends user-approved follow-up emails to leads via Gmail",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": [
+        {
+          "tool_name": "gmail",
+          "action_names": ["GMAIL_SEND_EMAIL"],
+          "tool_source": "composio",
+          "persist_auth": true,
+          "server_id": "",
+          "provider_uuid": "6980d819100ddff45dec4e80",
+          "credential_id": ""
+        }
+      ],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  },
+  "agent_ids": [
+    "69a0fe3cc5d218ed7f28b1e5",
+    "69a0fe3c599c6561fdb6f77f",
+    "69a0fe4ead35e97324df0fe9",
+    "69a0fe65ad35e97324df0feb"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "69a0fe65ad35e97324df0feb",
+  "description": "Sends user-approved follow-up emails to leads via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "recipient_email": "string",
+    "subject": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "status": "sent",
+    "recipient_email": "jane.smith@acme.com",
+    "subject": "Following up on your demo request, Jane",
+    "message": "Email successfully sent to jane.smith@acme.com via Gmail."
+  }
+}

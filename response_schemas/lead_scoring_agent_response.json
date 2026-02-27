@@ -1,0 +1,32 @@
+{
+  "agent_name": "Lead Scoring Agent",
+  "agent_id": "69a0fe3cc5d218ed7f28b1e5",
+  "description": "Analyzes lead engagement patterns and assigns a priority score (1-100) with tier label",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "lead_name": "string",
+    "company": "string",
+    "email": "string",
+    "score": "number",
+    "tier": "string",
+    "rationale": ["string"],
+    "engagement_summary": "string"
+  },
+  "example_response": {
+    "lead_name": "Jane Smith",
+    "company": "Acme Corp",
+    "email": "jane.smith@acme.com",
+    "score": 78,
+    "tier": "Hot",
+    "rationale": [
+      "Demo requested signals strong buying intent (+30 points)",
+      "3 form submissions indicate active evaluation (+18 points)",
+      "5 content downloads show deep research engagement (+15 points)",
+      "12 email opens demonstrate consistent interest (+10 points)",
+      "8 website visits reflect sustained awareness (+5 points)"
+    ],
+    "engagement_summary": "High-intent lead with strong multi-channel engagement across demo requests, form submissions, and content consumption."
+  }
+}
